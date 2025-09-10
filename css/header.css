@@ -1,0 +1,236 @@
+/* Header styles */
+header {
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px 0 rgba(0,0,0,.05);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    height: 80px;
+    border-bottom: 1px solid #f5f5f6;
+}
+
+.logo_container {
+    padding: 10px 30px 10px 0;
+    min-width: 120px;
+}
+
+.myntra_home {
+    height: 36px;
+    width: auto;
+}
+
+/* Search bar styles */
+.search_bar {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f6;
+    border-radius: 4px;
+    padding: 0 10px;
+    margin: 0 20px;
+    flex: 1;
+    max-width: 400px;
+    position: relative;
+}
+
+.search_icon {
+    color: #282c3f;
+    font-size: 20px;
+    padding-right: 10px;
+}
+
+.search_input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #282c3f;
+    width: 100%;
+    padding: 8px 0;
+}
+
+.search_input:focus {
+    border-color: #282c3f;
+}
+
+.search_suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 0 0 4px 4px;
+    max-height: 400px;
+    overflow-y: auto;
+    display: none;
+    z-index: 1000;
+    margin-top: 2px;
+}
+
+.search_bar.active .search_suggestions {
+    display: block;
+}
+
+.suggestion_item {
+    padding: 12px 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.suggestion_item:hover {
+    background-color: #f5f5f6;
+}
+
+.suggestion_item img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.suggestion_details {
+    flex: 1;
+}
+
+.suggestion_name {
+    font-size: 14px;
+    color: #282c3f;
+    margin-bottom: 4px;
+}
+
+.suggestion_category {
+    font-size: 12px;
+    color: #94969f;
+}
+
+/* Action bar styles */
+.action_bar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.action_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: #282c3f;
+}
+
+.action_icon {
+    font-size: 24px;
+    color: #282c3f;
+}
+
+.action_name {
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.bag-item-count {
+    background-color: #f16565;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 0 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    right: -8px;
+    transform: translate(0, -50%);
+}
+
+/* Button styles */
+.btn-add-bag {
+    background-color: #ff3f6c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.btn-add-bag:hover {
+    background-color: #ff527b;
+}
+
+/* Main content area */
+main {
+    background-color: #ffffff;
+    min-height: calc(100vh - 80px);
+    padding: 20px 0;
+}
+
+/* Product styles */
+.company {
+    font-weight: 500;
+    color: #282c3f;
+    margin-top: 8px;
+}
+
+.item-name {
+    color: #535766;
+    margin-top: 4px;
+    font-size: 14px;
+}
+
+.price {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.current-price {
+    font-weight: 700;
+    color: #282c3f;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #7e818c;
+    margin-left: 5px;
+}
+
+.discount {
+    color: #ff905a;
+    font-weight: 500;
+    margin-left: 5px;
+}
+
+/* Footer styles */
+footer {
+    background-color: #fafbfc;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+.footer_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer_column h3 {
+    color: #282c3f;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.footer_column a {
+    display: block;
+    color: #696b79;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
